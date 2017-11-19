@@ -1,1 +1,5 @@
-Please complete.
+* Hardware Components
+* Software Components
+* Hardware Assembly
+* Software Development
+* References
