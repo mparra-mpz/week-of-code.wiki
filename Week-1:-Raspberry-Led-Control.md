@@ -1,4 +1,4 @@
-* Hardware Components
+* [Hardware Components](https://github.com/mparra-mpz/Week-Of-Code/wiki/Week-1:-Raspberry-Led-Control#hardware-components)
 * Software Components
 * Hardware Assembly
 * Software Development
