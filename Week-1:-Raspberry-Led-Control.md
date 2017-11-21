@@ -10,3 +10,7 @@
 * Breadboard.
 * Led.
 * 220[Ω] Resistance.
+
+## Software Components
+* [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian).
+* [Fritzing](http://fritzing.org/home).
