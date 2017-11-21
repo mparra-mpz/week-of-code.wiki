@@ -1,16 +1,16 @@
 * [Hardware Components](https://github.com/mparra-mpz/Week-Of-Code/wiki/Week-1:-Raspberry-Led-Control#hardware-components)
-* Software Components
+* [Software Components](https://github.com/mparra-mpz/Week-Of-Code/wiki/Week-1:-Raspberry-Led-Control#software-components)
 * Hardware Assembly
 * Software Development
 * References
 
 ## Hardware Components
-* [Raspberry Pi 1 Model B+](https://www.raspberrypi.org/products/raspberry-pi-1-model-b).
-* [Assembled Pi T-Cobbler Plus](https://www.adafruit.com/product/2028).
-* Breadboard.
-* Led.
-* 220[Ω] Resistance.
+* [Raspberry Pi 1 Model B+](https://www.raspberrypi.org/products/raspberry-pi-1-model-b)
+* [Assembled Pi T-Cobbler Plus](https://www.adafruit.com/product/2028)
+* Breadboard
+* Led
+* 220[Ω] Resistance
 
 ## Software Components
-* [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian).
-* [Fritzing](http://fritzing.org/home).
+* [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian)
+* [Fritzing](http://fritzing.org/home)
