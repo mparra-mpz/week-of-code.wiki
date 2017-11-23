@@ -19,6 +19,6 @@
 ## Hardware Assembly
 
 ## Software Development
-I suggest read the Raspberry Pi [documentation](https://www.raspberrypi.org/documentation) to learn about different configurations options.
+I suggest review the Raspberry Pi [documentation](https://www.raspberrypi.org/documentation) in the case of problems with the Raspberry Pi.
 
 ## References
