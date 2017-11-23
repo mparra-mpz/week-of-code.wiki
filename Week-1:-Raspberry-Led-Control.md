@@ -2,7 +2,6 @@
 * [Software Components](https://github.com/mparra-mpz/Week-Of-Code/wiki/Week-1:-Raspberry-Led-Control#software-components)
 * Hardware Assembly
 * [Software Development](https://github.com/mparra-mpz/Week-Of-Code/wiki/Week-1:-Raspberry-Led-Control#software-development)
-* References
 
 ## Hardware Components
 * [Raspberry Pi 1 Model B+](https://www.raspberrypi.org/products/raspberry-pi-1-model-b)
@@ -19,6 +18,4 @@
 ## Hardware Assembly
 
 ## Software Development
-I suggest review the Raspberry Pi [documentation](https://www.raspberrypi.org/documentation) in the case of problems with the Raspberry Pi.
-
-## References
+I suggest review the Raspberry Pi [documentation](https://www.raspberrypi.org/documentation) in the case of problems with the Raspberry Pi. Wiring Pi [install documentation](http://wiringpi.com/download-and-install) is very easy to follow, so we won't spent time on that. About the code...
