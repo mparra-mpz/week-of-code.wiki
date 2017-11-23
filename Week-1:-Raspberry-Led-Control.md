@@ -14,6 +14,7 @@
 ## Software Components
 * [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian)
 * [Fritzing](http://fritzing.org/home)
+* [Wiring Pi](http://wiringpi.com)
 
 ## Hardware Assembly
 
