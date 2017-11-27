@@ -1,6 +1,6 @@
 * [Hardware Components](https://github.com/mparra-mpz/Week-Of-Code/wiki/Week-1:-Raspberry-Led-Control#hardware-components)
 * [Software Components](https://github.com/mparra-mpz/Week-Of-Code/wiki/Week-1:-Raspberry-Led-Control#software-components)
-* Hardware Assembly
+* [Hardware Assembly](https://github.com/mparra-mpz/week-of-code/wiki/Week-1:-Raspberry-Led-Control#hardware-assembly)
 * [Software Development](https://github.com/mparra-mpz/Week-Of-Code/wiki/Week-1:-Raspberry-Led-Control#software-development)
 
 ## Hardware Components
@@ -17,6 +17,7 @@
 
 ## Hardware Assembly
 Connect the GPIO 21 to a 220[Ω] resistance, then connect the led's anode to the ground and finally connect the led's cathode to the 220[Ω] resistance.
+
 ![Hardware Assembly](https://github.com/mparra-mpz/week-of-code/blob/master/week-1/doc/img/week-1.png)
 
 ## Software Development
