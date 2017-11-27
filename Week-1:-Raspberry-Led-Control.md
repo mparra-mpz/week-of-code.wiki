@@ -16,9 +16,11 @@
 * [Wiring Pi](http://wiringpi.com)
 
 ## Hardware Assembly
+![Raspberry GPIO Map](https://github.com/mparra-mpz/week-of-code/blob/master/week-1/doc/img/gpio-numbers-pi2.png)
+
 Connect the GPIO 21 to a 220[Ω] resistance, then connect the led's anode to the ground and finally connect the led's cathode to the 220[Ω] resistance.
 
 ![Hardware Assembly](https://github.com/mparra-mpz/week-of-code/blob/master/week-1/doc/img/week-1.png)
 
 ## Software Development
-I suggest review the Raspberry Pi [documentation](https://www.raspberrypi.org/documentation) in the case of problems with the Raspberry Pi. Wiring Pi [install documentation](http://wiringpi.com/download-and-install) is very easy to follow, so we won't spent time on that. About the code...
+I suggest review the Raspberry Pi [documentation](https://www.raspberrypi.org/documentation) in case of problems with the Raspberry Pi. Wiring Pi [install documentation](http://wiringpi.com/download-and-install) is very easy to follow, so we won't spent time on that. About the code...
