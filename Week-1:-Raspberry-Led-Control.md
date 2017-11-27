@@ -23,4 +23,17 @@ Connect the GPIO 21 to a 220[Ω] resistance, then connect the led's anode to the
 ![Hardware Assembly](https://github.com/mparra-mpz/week-of-code/blob/master/week-1/doc/img/week-1.png)
 
 ## Software Development
-I suggest review the Raspberry Pi [documentation](https://www.raspberrypi.org/documentation) in case of problems with the Raspberry Pi. Wiring Pi [install documentation](http://wiringpi.com/download-and-install) is very easy to follow, so we won't spent time on that. About the code...
+I suggest review the Raspberry Pi [documentation](https://www.raspberrypi.org/documentation) in case of problems with the Raspberry Pi. Wiring Pi [install documentation](http://wiringpi.com/download-and-install) is very easy to follow, so we won't spent time on that. I suggest use the command `gpio readall` to identify the GPIO scheme in the Wiring Pi configuration (In my case GPIO 21 is pin 29).
+```C
+// WiringPi initialization and setup.
+wiringPiSetup();
+
+// Set pin BCM 21 (pin 29) as output.
+pinMode(29, OUTPUT);
+
+// Turn on the pin 29.
+digitalWrite(29, HIGH);
+
+// Pause during 0.5 seconds.
+delay(500);
+```
