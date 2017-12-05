@@ -12,7 +12,10 @@
 * [Google Spreadsheet](https://www.google.com/intl/es-419_cl/sheets/about)
 
 ## Software Development
-In this project I sent cpu and gpu temperatures in the Raspberry Pi B+ to a google spreadsheet, first you need to get a signal credential from google, read this excelent [tutorail](http://gspread.readthedocs.io/en/latest/oauth2.html) to learn how to get the credential. After that you need to install `gspread` and `oauth2client`, I advice to use `pip` to install this python modules.
+In this project I sent cpu and gpu temperatures in the Raspberry Pi B+ to a google spreadsheet, first you need to get a signal credential from google, read this excelent [tutorail](http://gspread.readthedocs.io/en/latest/oauth2.html) to learn how to get the credential. 
+**Important note: The signal credential will generate a "fake" e-mail, make sure share your spreadsheet with this fake mail.**
+
+After that you need to install `gspread` and `oauth2client`, I advice to use `pip` to install this python modules.
 
 ```
 sudo apt-get install python-pip
@@ -23,17 +26,17 @@ sudo pip install --upgrade oauth2client
 You can get the cpu temperature from the file `/sys/class/thermal/thermal_zone0/temp`. For the gpu temperature you must execute the following command `/opt/vc/bin/vcgencmd measure_temp`.
 
 ```python
-            # Send information to google docs.
-            # Define as scope a google spreadsheet.
-            scope = ['https://spreadsheets.google.com/feeds']
-            # The credential_file is the json file with the signal credential from google.
-            credentials = ServiceAccountCredentials.from_json_keyfile_name(credential_file, scope)
-            # Stablish the connection.
-            connection= gspread.authorize(credentials)
-            # Open the spreadsheet Raspberry Temperature.
-            spreadsheet = connection.open('Raspberry Temperature')
-            # Load the first worksheet.
-            worksheet = spreadsheet.get_worksheet(0)
-            # Add a row in the end, create a column for the timestamp, the cpu and gpu temperatures.
-            worksheet.append_row((timestamp, cpu, gpu)
+# Send information to google docs.
+# Define as scope a google spreadsheet.
+scope = ['https://spreadsheets.google.com/feeds']
+# The credential_file is the json file with the signal credential from google.
+credentials = ServiceAccountCredentials.from_json_keyfile_name(credential_file, scope)
+# Stablish the connection.
+connection= gspread.authorize(credentials)
+# Open the spreadsheet Raspberry Temperature.
+spreadsheet = connection.open('Raspberry Temperature')
+# Load the first worksheet.
+worksheet = spreadsheet.get_worksheet(0)
+# Add a row in the end, create a column for the timestamp, the cpu and gpu temperatures.
+worksheet.append_row((timestamp, cpu, gpu)
 ```
