@@ -45,4 +45,4 @@ My final result looks like:
 ![](https://github.com/mparra-mpz/week-of-code/blob/master/week-2/doc/Temperature.png)
 
 
-You can check the curren status is in this [link](https://docs.google.com/spreadsheets/d/1JZ8Gv75OLrok0jaIdykqPIRpjI7GIHZWL6rRuJYjQsg/edit?usp=sharing)
+You can check the current status in this [link](https://docs.google.com/spreadsheets/d/1JZ8Gv75OLrok0jaIdykqPIRpjI7GIHZWL6rRuJYjQsg/edit?usp=sharing)
