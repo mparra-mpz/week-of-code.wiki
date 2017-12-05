@@ -41,4 +41,4 @@ worksheet = spreadsheet.get_worksheet(0)
 worksheet.append_row((timestamp, cpu, gpu)
 ```
 
-![](https://github.com/mparra-mpz/week-of-code/blob/master/week-2/doc/Temperature.png)
+![Example](https://github.com/mparra-mpz/week-of-code/blob/master/week-2/doc/Temperature.png)
