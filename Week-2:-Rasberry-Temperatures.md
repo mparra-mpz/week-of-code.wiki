@@ -40,3 +40,5 @@ worksheet = spreadsheet.get_worksheet(0)
 # Add a row in the end, create a column for the timestamp, the cpu and gpu temperatures.
 worksheet.append_row((timestamp, cpu, gpu)
 ```
+
+![](https://github.com/mparra-mpz/week-of-code/blob/master/week-2/doc/Temperature.png)
