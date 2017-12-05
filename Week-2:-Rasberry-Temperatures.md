@@ -19,3 +19,21 @@ sudo apt-get install python-pip
 sudo pip install gspread
 sudo pip install --upgrade oauth2client
 ```
+
+You can get the cpu temperature from the file `/sys/class/thermal/thermal_zone0/temp`. For the gpu temperature you must execute the following command `/opt/vc/bin/vcgencmd measure_temp`.
+
+```python
+            # Send information to google docs.
+            # Define as scope a google spreadsheet.
+            scope = ['https://spreadsheets.google.com/feeds']
+            # The credential_file is the json file with the signal credential from google.
+            credentials = ServiceAccountCredentials.from_json_keyfile_name(credential_file, scope)
+            # Stablish the connection.
+            connection= gspread.authorize(credentials)
+            # Open the spreadsheet Raspberry Temperature.
+            spreadsheet = connection.open('Raspberry Temperature')
+            # Load the first worksheet.
+            worksheet = spreadsheet.get_worksheet(0)
+            # Add a row in the end, create a column for the timestamp, the cpu and gpu temperatures.
+            worksheet.append_row((timestamp, cpu, gpu)
+```
