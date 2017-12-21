@@ -12,7 +12,7 @@
 * [Google Spreadsheet](https://www.google.com/intl/es-419_cl/sheets/about)
 
 ## Software Development
-In this project I sent cpu and gpu temperatures in the Raspberry Pi B+ to a google spreadsheet, first you need to get a signal credential from google, read this excelent [tutorail](http://gspread.readthedocs.io/en/latest/oauth2.html) to learn how to get the credential. 
+In this project I sent cpu and gpu temperatures in the Raspberry Pi B+ to a google spreadsheet, first you need to get a signal credential from google, read this excelent [tutorial](http://gspread.readthedocs.io/en/latest/oauth2.html) to learn how to get the credential. 
 **Important note: The signal credential will generate a "fake" e-mail, make sure share your spreadsheet with this fake mail.**
 
 After that you need to install `gspread` and `oauth2client`, I advice to use `pip` to install this python modules.
