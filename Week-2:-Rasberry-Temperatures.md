@@ -40,9 +40,11 @@ worksheet = spreadsheet.get_worksheet(0)
 # Add a row in the end, create a column for the timestamp, the cpu and gpu temperatures.
 worksheet.append_row((timestamp, cpu, gpu)
 ```
+
+You can run the application in different ways, for example: `python gspread-temperatures.py -f ~/CODE/raspberry-pi-cd4c80393fcc.json`.
+
 My final result looks like:
 
 ![](https://github.com/mparra-mpz/week-of-code/blob/master/week-2/doc/Temperature.png)
-
 
 You can check the current status in this [link](https://docs.google.com/spreadsheets/d/1JZ8Gv75OLrok0jaIdykqPIRpjI7GIHZWL6rRuJYjQsg/edit?usp=sharing)
