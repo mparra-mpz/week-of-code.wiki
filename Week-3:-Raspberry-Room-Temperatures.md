@@ -55,5 +55,6 @@ temperature = temperature / sample
 You can run the application in different ways, for example: `python ambient-temperature.py -f ~/CODE/raspberry-pi-cd4c80393fcc.json`.
 
 My final result looks:
+![](https://github.com/mparra-mpz/week-of-code/blob/master/week-3/doc/img/result.png)
 
 You can check the current status in this [link](https://docs.google.com/spreadsheets/d/1JZ8Gv75OLrok0jaIdykqPIRpjI7GIHZWL6rRuJYjQsg/edit?usp=sharing).
