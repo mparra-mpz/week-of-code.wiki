@@ -1,7 +1,7 @@
-* [Hardware Components]()
-* [Software Components]()
-* [Hardware Assembly]()
-* [Software Development]()
+* [Hardware Components](https://github.com/mparra-mpz/week-of-code/wiki/Week-3:-Raspberry-Room-Temperatures#hardware-components)
+* [Software Components](https://github.com/mparra-mpz/week-of-code/wiki/Week-3:-Raspberry-Room-Temperatures#software-components)
+* [Hardware Assembly](https://github.com/mparra-mpz/week-of-code/wiki/Week-3:-Raspberry-Room-Temperatures#hardware-assembly)
+* [Software Development](https://github.com/mparra-mpz/week-of-code/wiki/Week-3:-Raspberry-Room-Temperatures#software-development)
 
 ## Hardware Components
 * [Raspberry Pi 1 Model B+](https://www.raspberrypi.org/products/raspberry-pi-1-model-b)
