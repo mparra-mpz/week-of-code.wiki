@@ -53,3 +53,5 @@ temperature = temperature / sample
 ```
 
 You can run the application in different ways, for example: `python ambient-temperature.py -f ~/CODE/raspberry-pi-cd4c80393fcc.json`.
+
+My final result looks:
