@@ -30,7 +30,7 @@ To stablish a serial connection with python you need install the pySerial module
 pip install pyserial
 ```
 
-For the serial connection, we need the serial port name in my case is `/dev/ttyACM0`, the baud rate in my case is 9600 and the timeout in my case is 3 seconds. While the serial port is delivering data (not empty) I storage the data in a string, after that I calculate the average temperature.
+For the serial connection, I need the serial port name in my case is `/dev/ttyACM0`, the baud rate in my case is 9600 and the timeout in my case is 3 seconds. While the serial port is delivering data (not empty) I storage the data in a string, after that I calculate the average temperature.
 
 ```python
 # Open Serial connection.
@@ -51,3 +51,5 @@ for element in data_list:
         temperature = temperature + float(element)
 temperature = temperature / sample
 ```
+
+You can run the application in different ways, for example: `python ambient-temperature.py -f ~/CODE/raspberry-pi-cd4c80393fcc.json`.
