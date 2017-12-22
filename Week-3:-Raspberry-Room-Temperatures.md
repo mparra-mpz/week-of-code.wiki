@@ -23,6 +23,8 @@
 As we can see in the previous image the connection is very simple,  in the tmp36gz sensor the left leg should be connected to the power (5 [V]), the right leg to the ground and the middle leg to the analog port 0. The raspberry and the arduino will be connected with a USB cable.
 
 ## Software Development
+The connection with the google docs was studied in week 2 project, so read this [link](https://github.com/mparra-mpz/week-of-code/wiki/Week-2:-Rasberry-Temperatures#software-development) first.
+
 ```python
 # Open Serial connection.
 port = serial.Serial("/dev/ttyACM0", baudrate=9600, timeout=3.0)
