@@ -20,5 +20,6 @@
 
 ## Hardware Assembly
 ![](https://github.com/mparra-mpz/week-of-code/blob/master/week-3/doc/img/week-3.png)
+As we can see in the previous image the connection is very simple,  in the tmp36gz sensor the left leg should be connected to the power (5 [V]), the right leg to the ground and the middle leg to the analog port 0. The raspberry and the arduino will be connected with a USB cable.
 
 ## Software Development
