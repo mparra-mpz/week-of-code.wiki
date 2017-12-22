@@ -25,6 +25,13 @@ As we can see in the previous image the connection is very simple,  in the tmp36
 ## Software Development
 The connection with the google docs was studied in week 2 project, so read this [link](https://github.com/mparra-mpz/week-of-code/wiki/Week-2:-Rasberry-Temperatures#software-development) first.
 
+To stablish a serial connection with python you need install the pySerial module, I advice to use pip for the installation.
+```
+pip install pyserial
+```
+
+For the serial connection, we need the serial port name in my case is `/dev/ttyACM0`, the baud rate in my case is 9600 and the timeout in my case is 3 seconds. While the serial port is delivering data (not empty) I storage the data in a string, after that I calculate the average temperature.
+
 ```python
 # Open Serial connection.
 port = serial.Serial("/dev/ttyACM0", baudrate=9600, timeout=3.0)
