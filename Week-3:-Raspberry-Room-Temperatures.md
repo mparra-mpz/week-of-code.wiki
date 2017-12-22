@@ -23,3 +23,22 @@
 As we can see in the previous image the connection is very simple,  in the tmp36gz sensor the left leg should be connected to the power (5 [V]), the right leg to the ground and the middle leg to the analog port 0. The raspberry and the arduino will be connected with a USB cable.
 
 ## Software Development
+```python
+# Open Serial connection.
+port = serial.Serial("/dev/ttyACM0", baudrate=9600, timeout=3.0)
+# Read all the data in the serial port and store in a string.
+data = ""
+rcv = port.readline()
+while rcv != "":
+    data = data + rcv
+    rcv = port.readline()
+# Calculate the average temperature read from the serial port.
+temperature = 0.0
+sample = 0
+data_list = data.split("\n")
+for element in data_list:
+    if element != "":
+        sample = sample + 1
+        temperature = temperature + float(element)
+temperature = temperature / sample
+```
