@@ -19,5 +19,6 @@
 * [Google Spreadsheet](https://www.google.com/intl/es-419_cl/sheets/about)
 
 ## Hardware Assembly
+![](https://github.com/mparra-mpz/week-of-code/blob/master/week-3/doc/img/week-3.png)
 
 ## Software Development
